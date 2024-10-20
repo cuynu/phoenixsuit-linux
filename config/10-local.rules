@@ -1,0 +1,3 @@
+ACTION!="add",GOTO="cfgend"
+KERNEL=="aw_efex*",GROUP="xxx",OWNER="xxx",MODE="666"
+LABEL="cfgend"
